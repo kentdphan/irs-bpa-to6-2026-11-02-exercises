@@ -142,6 +142,18 @@ Monday to Wednesday run in the class's Databricks workspace, from your Git folde
 | 3 | [Four exercise notebooks](week-03/day-03/README.md) | [From parsed returns to features and leak-free sets](week-03/day-03/README.md) |
 | 4 | No notebook: terminal steps | [Run Databricks from outside it](week-03/day-04/README.md) |
 
+## Week 4
+
+Monday to Thursday run in the class's Databricks workspace, from your Git folder of this repository. Pull it at the start of each day. Friday is Challenge 4, in Databricks too, from your own public fork of this repository: its README says how.
+
+| Day | Notebook | Exercises |
+|---|---|---|
+| 1 | [Three exercise notebooks](week-04/day-01/README.md) | [What a model is, a baseline to beat, and the defence of each feature](week-04/day-01/README.md) |
+| 2 | [Three exercise notebooks](week-04/day-02/README.md) | [The labels and each feature checked, two candidates trained and recorded in MLflow](week-04/day-02/README.md) |
+| 3 | [Three exercise notebooks](week-04/day-03/README.md) | [The two candidates judged: four cells, precision and recall, a threshold from capacity](week-04/day-03/README.md) |
+| 4 | [Three exercise notebooks](week-04/day-04/README.md) | [The features the model leans on, case #123 explained, and selection rates by group](week-04/day-04/README.md) |
+| 5 | [Challenge 4's notebook](week-04/day-05/README.md) | [A second examination group's list: the error that costs more, its list, and its defence](week-04/day-05/README.md) |
+
 ## When an exercise needs AI access
 
 Two exercises call a model through `model.py`, which sends each request through the Codex CLI that you signed in to in step 1: `same-note-five-times` and `system-prompt` on Day 2. Before those exercises, check access from the course folder:
